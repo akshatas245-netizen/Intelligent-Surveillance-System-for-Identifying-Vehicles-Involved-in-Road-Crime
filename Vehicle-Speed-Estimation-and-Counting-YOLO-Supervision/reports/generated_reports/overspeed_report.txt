@@ -1,0 +1,234 @@
+==================================================
+            OVERSPEED VIOLATION REPORT            
+==================================================
+
+Report Generated    : 2026-09-29 14:32:46
+Total Violations    : 16
+
+--------------------------------------------------
+ VIOLATION #1                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:31:49
+
+Vehicle ID      : #13
+Vehicle Type    : car
+
+Recorded Speed  : 119.0 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 9.0 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #2                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:31:50
+
+Vehicle ID      : #7
+Vehicle Type    : car
+
+Recorded Speed  : 110.2 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 0.2 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #3                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:31:50
+
+Vehicle ID      : #18
+Vehicle Type    : car
+
+Recorded Speed  : 139.7 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 29.7 km/h
+Severity        : Moderate
+
+--------------------------------------------------
+ VIOLATION #4                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:05
+
+Vehicle ID      : #29
+Vehicle Type    : car
+
+Recorded Speed  : 115.6 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 5.6 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #5                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:07
+
+Vehicle ID      : #41
+Vehicle Type    : car
+
+Recorded Speed  : 112.8 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 2.8 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #6                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:07
+
+Vehicle ID      : #43
+Vehicle Type    : car
+
+Recorded Speed  : 112.7 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 2.7 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #7                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:08
+
+Vehicle ID      : #19
+Vehicle Type    : car
+
+Recorded Speed  : 131.9 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 21.9 km/h
+Severity        : Moderate
+
+--------------------------------------------------
+ VIOLATION #8                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:18
+
+Vehicle ID      : #52
+Vehicle Type    : car
+
+Recorded Speed  : 110.9 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 0.9 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #9                                     
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:19
+
+Vehicle ID      : #53
+Vehicle Type    : car
+
+Recorded Speed  : 112.7 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 2.7 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #10                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:32
+
+Vehicle ID      : #58
+Vehicle Type    : van
+
+Recorded Speed  : 115.7 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 5.7 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #11                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:32
+
+Vehicle ID      : #63
+Vehicle Type    : car
+
+Recorded Speed  : 116.4 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 6.4 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #12                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:33
+
+Vehicle ID      : #59
+Vehicle Type    : truck
+
+Recorded Speed  : 154.3 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 44.3 km/h
+Severity        : Severe
+
+--------------------------------------------------
+ VIOLATION #13                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:37
+
+Vehicle ID      : #64
+Vehicle Type    : car
+
+Recorded Speed  : 114.8 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 4.8 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #14                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:38
+
+Vehicle ID      : #66
+Vehicle Type    : car
+
+Recorded Speed  : 111.6 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 1.6 km/h
+Severity        : Minor
+
+--------------------------------------------------
+ VIOLATION #15                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:38
+
+Vehicle ID      : #11
+Vehicle Type    : car
+
+Recorded Speed  : 127.0 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 17.0 km/h
+Severity        : Moderate
+
+--------------------------------------------------
+ VIOLATION #16                                    
+--------------------------------------------------
+Date            : 2026-09-29
+Time            : 14:32:46
+
+Vehicle ID      : #3
+Vehicle Type    : truck
+
+Recorded Speed  : 110.9 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 0.9 km/h
+Severity        : Minor
+
+==================================================
+    Vehicle Speed Estimation & Counting System    
+==================================================

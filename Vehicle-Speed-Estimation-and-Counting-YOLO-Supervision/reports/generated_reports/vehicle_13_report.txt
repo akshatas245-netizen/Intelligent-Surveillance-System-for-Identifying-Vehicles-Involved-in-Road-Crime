@@ -1,0 +1,25 @@
+================================================
+           OVERSPEED VIOLATION REPORT           
+================================================
+
+Date            : 2026-09-24
+Time            : 19:56:03
+
+------------------------------------------------
+                VEHICLE DETAILS                 
+------------------------------------------------
+Vehicle ID      : #13
+Vehicle Type    : car
+
+------------------------------------------------
+                 SPEED DETAILS                  
+------------------------------------------------
+Recorded Speed  : 119.0 km/h
+Speed Limit     : 110.0 km/h
+Excess Speed    : 9.0 km/h
+Severity        : Minor
+
+================================================
+ This report was generated automatically by the 
+   Vehicle Speed Estimation & Counting System   
+================================================
