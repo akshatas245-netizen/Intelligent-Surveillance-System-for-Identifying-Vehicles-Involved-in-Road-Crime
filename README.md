@@ -20,13 +20,6 @@ Use cases include:
 
 ---
 
-## **Demo Video**
-
-Watch the full demonstration on YouTube:
-
-[![Watch the video](https://img.youtube.com/vi/1HSTwBKCELk/hqdefault.jpg)](https://youtu.be/1HSTwBKCELk)
-
----
 
 ## **Features**
 
