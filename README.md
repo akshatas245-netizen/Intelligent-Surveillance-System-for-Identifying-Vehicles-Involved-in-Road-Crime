@@ -20,7 +20,6 @@ Use cases include:
 
 ---
 
-
 ## **Features**
 
 * **Real-Time Vehicle Detection** using YOLO.
